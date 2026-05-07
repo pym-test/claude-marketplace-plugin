@@ -1,0 +1,9 @@
+{
+  "name": "marketplace",
+  "version": "0.1.0",
+  "description": "Claude Code 플러그인 마켓플레이스 - 플러그인 검색, 설치, 관리",
+  "author": {
+    "name": "Anonymous"
+  },
+  "keywords": ["marketplace", "plugins", "install", "search", "manage"]
+}
